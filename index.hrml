@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Budget Trail — thoughtful travel guides, beautiful destinations and practical itineraries for curious travellers.">
+  <title>The Budget Trail | Find Your Next Escape</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Georgia, serif;
+      background: #faf8f2;
+      color: #283c32;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 24px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e8e4d9;
+    }
+
+    .logo {
+      font-size: 23px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      color: #315b47;
+    }
+
+    nav a {
+      color: #405548;
+      text-decoration: none;
+      margin-left: 22px;
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+    }
+
+    .hero {
+      padding: 100px 8%;
+      text-align: center;
+      background:
+        linear-gradient(#152d2870, #152d2870),
+        url("https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1800")
+        center/cover;
+      color: white;
+    }
+
+    .hero p {
+      font-family: Arial, sans-serif;
+      letter-spacing: 3px;
+      font-size: 11px;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      font-size: clamp(40px, 7vw, 76px);
+      line-height: 1.1;
+      max-width: 750px;
+      margin: 22px auto;
+    }
+
+    .hero .intro {
+      font-family: Arial, sans-serif;
+      font-size: 15px;
+      letter-spacing: 0;
+      line-height: 1.8;
+      max-width: 550px;
+      margin: auto;
+      text-transform: none;
+    }
+
+    .section {
+      padding: 65px 8%;
+    }
+
+    .eyebrow {
+      color: #8b795d;
+      font-family: Arial, sans-serif;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      font-size: 34px;
+      margin: 10px 0 28px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: white;
+      padding-bottom: 18px;
+    }
+
+    .card img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card h3 {
+      font-size: 23px;
+      padding: 15px 17px 3px;
+    }
+
+    .card p {
+      font-family: Arial, sans-serif;
+      color: #777;
+      font-size: 13px;
+      padding: 0 17px;
+    }
+
+    .note {
+      background: #eaece3;
+      text-align: center;
+      padding: 55px 8%;
+    }
+
+    .note p {
+      max-width: 620px;
+      margin: 12px auto 0;
+      font-family: Arial, sans-serif;
+      color: #59675d;
+    }
+
+    footer {
+      padding: 30px;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      color: #777;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      nav a {
+        margin: 0 7px;
+      }
+
+      .hero {
+        padding: 75px 7%;
+      }
+
+      .section {
+        padding: 45px 6%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">THE BUDGET TRAIL</div>
+    <nav>
+      <a href="#destinations">Explore</a>
+      <a href="#stories">Stories</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <p>Travel a little. Dream a lot.</p>
+    <h1>Find your next beautiful escape.</h1>
+    <p class="intro">
+      Thoughtful travel guides, little discoveries and practical
+      itineraries for travellers who want to see more without
+      spending more.
+    </p>
+  </section>
+
+  <section class="section" id="destinations">
+    <p class="eyebrow">A world waiting to be explored</p>
+    <h2>Where to next?</h2>
+
+    <div class="cards">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800"
+             alt="Himalayan mountain landscape">
+        <h3>Bhutan</h3>
+        <p>Mountain escapes, monasteries and a slower way of travelling.</p>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800"
+             alt="Traditional Kyoto street in Japan">
+        <h3>Japan</h3>
+        <p>Beautiful streets, culture, food and unforgettable discoveries.</p>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800"
+             alt="Mountain landscape">
+        <h3>India</h3>
+        <p>Hidden corners, mountain trails and adventures closer to home.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="note" id="about">
+    <p class="eyebrow">A note from The Budget Trail</p>
+    <h2>More experiences. Thoughtful spending.</h2>
+    <p>
+      This is a space for curious travellers, beautiful places
+      and trips planned with a little more thought. Let's make
+      every journey count.
+    </p>
+  </section>
+
+  <footer id="stories">
+    © 2026 The Budget Trail · Made for curious travellers.
+  </footer>
+
+</body>
+</html>
