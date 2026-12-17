@@ -1,0 +1,461 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>7 Days in Bhutan | The Budget Trail</title>
+<meta name="description" content="Plan a beautiful 7-day Bhutan trip covering Paro, Thimphu, Punakha and Phobjikha. Explore our itinerary, travel tips and budget guide.">
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #faf8f2;
+  color: #293b31;
+  font-family: Georgia, serif;
+  line-height: 1.8;
+}
+
+header {
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e9e4d9;
+}
+
+.logo {
+  color: #315b47;
+  font-size: 21px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-decoration: none;
+}
+
+header a.back {
+  color: #59675d;
+  text-decoration: none;
+  font: 13px Arial, sans-serif;
+}
+
+.hero {
+  min-height: 530px;
+  display: flex;
+  align-items: end;
+  padding: 65px 9%;
+  color: white;
+  background:
+    linear-gradient(transparent, #142a2499),
+    url("https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=1800")
+    center/cover;
+}
+
+.hero-content { max-width: 750px; }
+
+.eyebrow {
+  font: 11px Arial, sans-serif;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: clamp(45px, 8vw, 76px);
+  line-height: 1.1;
+  margin: 18px 0;
+}
+
+.hero p {
+  font: 15px Arial, sans-serif;
+  max-width: 540px;
+}
+
+.meta {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+  font: 12px Arial, sans-serif;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 65px 25px;
+}
+
+.intro {
+  max-width: 740px;
+  margin: auto;
+  text-align: center;
+}
+
+.intro h2 {
+  font-size: 34px;
+  line-height: 1.3;
+  margin: 12px 0 20px;
+}
+
+.intro p { color: #66736a; }
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 45px 0;
+}
+
+.fact {
+  background: #eaece3;
+  text-align: center;
+  padding: 22px 10px;
+}
+
+.fact strong {
+  display: block;
+  font-size: 23px;
+  color: #315b47;
+}
+
+.fact span {
+  font: 11px Arial, sans-serif;
+  color: #68746b;
+}
+
+h2.section-title {
+  font-size: 34px;
+  line-height: 1.3;
+  margin: 12px 0 25px;
+}
+
+h3 {
+  font-size: 23px;
+  margin: 25px 0 10px;
+}
+
+p { margin-bottom: 16px; }
+
+.day {
+  padding: 35px 0;
+  border-top: 1px solid #e5e1d7;
+}
+
+.day-label {
+  color: #9a805b;
+  font: 11px Arial, sans-serif;
+  letter-spacing: 2px;
+}
+
+.day img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  margin: 15px 0;
+}
+
+.day ul {
+  padding-left: 22px;
+  color: #58665d;
+}
+
+.tip {
+  background: #eaece3;
+  padding: 25px;
+  margin: 28px 0;
+}
+
+.tip strong {
+  display: block;
+  color: #315b47;
+  margin-bottom: 5px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font: 14px Arial, sans-serif;
+}
+
+td, th {
+  border-bottom: 1px solid #e2ded4;
+  padding: 13px 10px;
+  text-align: left;
+}
+
+th { color: #315b47; }
+
+.cta {
+  background: #315b47;
+  color: white;
+  text-align: center;
+  padding: 45px 25px;
+}
+
+.cta h2 { font-size: 30px; }
+
+.cta p {
+  font: 14px Arial, sans-serif;
+  margin-top: 10px;
+}
+
+footer {
+  padding: 30px;
+  text-align: center;
+  font: 12px Arial, sans-serif;
+  color: #778077;
+}
+
+@media(max-width: 600px) {
+  header { padding: 18px 5%; }
+  .hero { min-height: 430px; padding: 40px 7%; }
+  .facts { grid-template-columns: 1fr; }
+  .container { padding: 45px 20px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a class="logo" href="index.html">THE BUDGET TRAIL</a>
+  <a class="back" href="index.html">← Back to home</a>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">Bhutan · Travel Guide</div>
+    <h1>7 Days in Bhutan</h1>
+    <p>A little Himalayan escape through mountain valleys,
+    peaceful monasteries and beautiful winding roads.</p>
+    <div class="meta">
+      <span>7 DAYS / 6 NIGHTS</span>
+      <span>FIRST-TIMER GUIDE</span>
+      <span>INDIA TO BHUTAN</span>
+    </div>
+  </div>
+</section>
+
+<main class="container">
+
+  <section class="intro">
+    <div class="eyebrow">The journey begins</div>
+    <h2>A week in the mountains, at a slower pace.</h2>
+    <p>
+      Bhutan is a destination where the journey is just as
+      memorable as the places themselves. Think winding
+      mountain roads, colourful prayer flags, quiet valleys
+      and monasteries surrounded by dramatic landscapes.
+    </p>
+    <p>
+      This itinerary is designed for a first visit, with
+      enough time to explore without rushing from one
+      attraction to another.
+    </p>
+  </section>
+
+  <section class="facts">
+    <div class="fact">
+      <strong>7 Days</strong>
+      <span>Trip duration</span>
+    </div>
+    <div class="fact">
+      <strong>4 Places</strong>
+      <span>On the route</span>
+    </div>
+    <div class="fact">
+      <strong>6 Nights</strong>
+      <span>Accommodation</span>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">Your route</div>
+    <h2 class="section-title">Where you'll go</h2>
+    <p>
+      Paro → Thimphu → Punakha → Phobjikha → Paro
+    </p>
+    <div class="tip">
+      <strong>Travel planning note</strong>
+      <p>
+        This route assumes arrival and departure through
+        Paro. Adjust your transport arrangements according
+        to your actual entry point.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">The itinerary</div>
+    <h2 class="section-title">Seven days in Bhutan</h2>
+
+    <article class="day">
+      <div class="day-label">DAY 01 · ARRIVAL</div>
+      <h3>Welcome to Paro, onwards to Thimphu</h3>
+      <p>
+        Arrive in Paro and enjoy the incredible mountain
+        scenery on your way towards Thimphu. Keep the first
+        day relaxed after your journey.
+      </p>
+      <ul>
+        <li>Arrive at Paro.</li>
+        <li>Travel to Thimphu.</li>
+        <li>Explore the town if time permits.</li>
+        <li>Enjoy a relaxed local dinner.</li>
+      </ul>
+    </article>
+
+    <article class="day">
+      <div class="day-label">DAY 02 · THIMPHU</div>
+      <h3>Discover the capital</h3>
+      <p>
+        Spend the day exploring Bhutanese culture, architecture
+        and local life.
+      </p>
+      <ul>
+        <li>Buddha Dordenma.</li>
+        <li>Memorial Chorten.</li>
+        <li>National Folk Heritage Museum.</li>
+        <li>Local markets and cafés.</li>
+      </ul>
+    </article>
+
+    <article class="day">
+      <div class="day-label">DAY 03 · PUNAKHA</div>
+      <h3>Mountain roads and beautiful valleys</h3>
+      <p>
+        Travel towards Punakha via Dochula Pass. Enjoy
+        mountain views and explore the peaceful valley.
+      </p>
+      <ul>
+        <li>Dochula Pass.</li>
+        <li>Punakha Dzong.</li>
+        <li>Walk across Punakha Suspension Bridge.</li>
+      </ul>
+    </article>
+
+    <article class="day">
+      <div class="day-label">DAY 04 · PHOBJIKHA</div>
+      <h3>A quieter side of Bhutan</h3>
+      <p>
+        Head towards Phobjikha Valley, known for its
+        open landscapes and peaceful atmosphere.
+      </p>
+      <ul>
+        <li>Enjoy the valley scenery.</li>
+        <li>Visit Gangtey Monastery.</li>
+        <li>Take a nature walk.</li>
+      </ul>
+    </article>
+
+    <article class="day">
+      <div class="day-label">DAY 05 · PARO</div>
+      <h3>Return to Paro</h3>
+      <p>
+        Make your way back to Paro. Spend the evening
+        exploring the town and enjoying the local food.
+      </p>
+      <ul>
+        <li>Scenic road journey.</li>
+        <li>Explore Paro town.</li>
+        <li>Visit local shops and cafés.</li>
+      </ul>
+    </article>
+
+    <article class="day">
+      <div class="day-label">DAY 06 · PARO</div>
+      <h3>The unforgettable Tiger's Nest</h3>
+      <p>
+        Dedicate the day to the famous Taktsang Monastery.
+        The hike is challenging in parts, so start early
+        and take your time.
+      </p>
+      <ul>
+        <li>Start the hike early.</li>
+        <li>Allow plenty of time for the return journey.</li>
+        <li>Carry water and snacks.</li>
+      </ul>
+    </article>
+
+    <article class="day">
+      <div class="day-label">DAY 07 · DEPARTURE</div>
+      <h3>One last look at the mountains</h3>
+      <p>
+        Enjoy breakfast, complete your departure
+        formalities and leave Bhutan with plenty of
+        photographs and memories.
+      </p>
+    </article>
+  </section>
+
+  <section>
+    <div class="eyebrow">Plan your spending</div>
+    <h2 class="section-title">Understanding your budget</h2>
+    <p>
+      Your total cost depends on your entry point, group size,
+      accommodation, transport and food preferences.
+      Here are some important expenses to include.
+    </p>
+
+    <table>
+      <tr>
+        <th>Expense</th>
+        <th>Planning note</th>
+      </tr>
+      <tr>
+        <td>Entry permit</td>
+        <td>Required for Indian visitors.</td>
+      </tr>
+      <tr>
+        <td>SDF</td>
+        <td>₹1,200 per adult per night under the current policy.</td>
+      </tr>
+      <tr>
+        <td>Accommodation</td>
+        <td>Depends on property and season.</td>
+      </tr>
+      <tr>
+        <td>Transport</td>
+        <td>Depends on route and vehicle arrangements.</td>
+      </tr>
+      <tr>
+        <td>Food</td>
+        <td>Depends on your preferences.</td>
+      </tr>
+    </table>
+
+    <div class="tip">
+      <strong>Important</strong>
+      Verify current entry rules, SDF rates and guide
+      requirements through official Bhutan tourism
+      sources before booking.
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">Before you go</div>
+    <h2 class="section-title">A few practical tips</h2>
+    <ul>
+      <li>Carry the required original travel documents.</li>
+      <li>Check the latest entry permit requirements.</li>
+      <li>Arrange a certified guide as required.</li>
+      <li>Carry layers, especially in colder months.</li>
+      <li>Keep some cash available.</li>
+      <li>Allow extra time for mountain road journeys.</li>
+    </ul>
+  </section>
+
+</main>
+
+<section class="cta">
+  <h2>Here's to your next adventure.</h2>
+  <p>Explore more thoughtfully with The Budget Trail.</p>
+</section>
+
+<footer>
+  © 2026 The Budget Trail · Travel thoughtfully.
+</footer>
+
+</body>
+</html>
